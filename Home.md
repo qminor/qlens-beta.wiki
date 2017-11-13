@@ -1,7 +1,7 @@
 # To-Do List for QLens
 
 # Short-term items:
-- [ ] Implement analytic solution for deflection of axially symmetric (q=1) Sersic profile. The axially symmetric solution is used to calculate the potential even for a non-symmetric Sersic lens, hence makes calculating time delays much faster.
+- [ ] Implement analytic solution for deflection of axially symmetric (q=1) Sersic profile (e.g. from Baltz et al. 2008). The axially symmetric solution for the deflection is used to calculate the potential for a non-symmetric Sersic lens, hence this would make calculating time delays much faster.
 - [ ] Implement command to write best-fit lens/source model to script so that it can be immediately reloaded
 - [ ] Allow for different image position error along x- versus y- directions
 
