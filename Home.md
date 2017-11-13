@@ -2,7 +2,7 @@
 
 # Short-term items:
 - [ ] Implement analytic solution for deflection of axially symmetric (q=1) Sersic profile (e.g. from Baltz et al. 2008). The axially symmetric solution for the deflection is used to calculate the potential for a non-symmetric Sersic lens, hence this would make calculating time delays much faster.
-- [ ] Implement command to write best-fit lens/source model to script so that it can be immediately reloaded
+- [ ] Implement command to write best-fit lens/source model to script so that it can be immediately reloaded and used at a later time
 - [ ] Allow for different image position error along x- versus y- directions
 
 # Long-term items:
