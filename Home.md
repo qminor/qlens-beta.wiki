@@ -6,6 +6,7 @@
 - [ ] Allow for different image position error along x- versus y- directions
 
 # Long-term items:
+- [ ] Write comprehensive user manual
 - [ ] Implement analytic source profile mode for pixel images (as opposed to pixellated source mode)
 - [ ] Develop fully adaptive source pixel grid, as an alternative to the adaptive Cartesian grid currently used
 - [ ] Allow for multiple lens plane configurations, i.e. multiple lenses at different redshifts
