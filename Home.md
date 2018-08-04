@@ -7,7 +7,7 @@
 - [ ] Write comprehensive user manual
 - [ ] Implement analytic source profile mode for pixel image fitting (as opposed to pixellated source mode)
 - [ ] Develop fully adaptive source pixel grid, as an alternative to the adaptive Cartesian grid currently used
-- [ ] Allow for multiple lens plane configurations, i.e. multiple lenses at different redshifts
+- [X] Allow for multiple lens plane configurations, i.e. multiple lenses at different redshifts
 - [ ] Develop Python wrapper for command-line interface
 - [ ] Develop gui & plotting (e.g. with matplotlib) to replace system calls to gnuplot
 - [ ] Include full pixel covariance matrix as an option
