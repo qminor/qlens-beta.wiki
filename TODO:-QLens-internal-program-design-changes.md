@@ -19,9 +19,6 @@ should all be handled by the ParamSettings structure.
 a huge amount of redundancy. Probably pointers in the Lens class should do the job for these. Make it so that
 extra parameters like these can be added/removed without screwing up the order in ParamSettings.
 
-- [ ] The extension or reduction of pointer lists should probably be handled in a separate function(s) which is
-called, rather than repeating this kind of code again and again (ugly, no one should have to look at it!).
-Templates could be used so that it accepts different types, or else just do different versions using
-different types.
+- [ ] The extension or reduction of pointer lists (like lens_list, e.g.) should probably be handled in a separate function(s) which is called, rather than repeating this kind of code again and again (ugly, no one should have to look at it!). Templates could be used so that it accepts different types, or else just do different versions using different types.
 
 - [ ] The use of the Vector container class (ivector, dvector) should probably just be eliminated entirely.
